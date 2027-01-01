@@ -2,31 +2,33 @@
 
 [Website](https://miladahmadi.ir/) · [LinkedIn](https://www.linkedin.com/in/miladahmadi5800/) · [فارسی](#fa)
 
-## Hi, I’m Milad
+## E-commerce development & AI tools
 
-I manage IT across three offices and build software for online stores. My work ranges from WooCommerce pricing and inventory sync to Nuxt storefronts and WordPress plugins.
+I build Nuxt storefronts and custom WooCommerce plugins. My work includes pricing gold jewelry by weight and live gold rates, syncing stock across stores, and connecting online shops to marketplaces.
 
-I like building tools that solve a specific problem. Here are two you can try.
+Alongside development, I manage IT across three offices, from network infrastructure to the internal tools teams use every day.
 
-- **[Dastyar](https://github.com/miladahmadi5800/dastyar#english)** answers questions using a WordPress site's content and hands the conversation to a person when needed. AI is optional.
-- **[Lean Guard](https://github.com/miladahmadi5800/lean-guard#english)** helps Claude review WordPress code for unnecessary assets, security issues and Persian layout problems.
+### Open-source projects
 
-For remote projects, [message me on LinkedIn](https://www.linkedin.com/in/miladahmadi5800/) with your platform, the task you want to improve and an example of the expected result.
+- **[Dastyar](https://github.com/miladahmadi5800/dastyar#english)** brings customer support into WordPress. It answers questions from site content and lets a human take over the conversation. AI is optional.
+- **[Lean Guard](https://github.com/miladahmadi5800/lean-guard#english)** is a Claude skill for reviewing WordPress code. It checks security, asset loading and right-to-left layouts, then reports findings before making changes.
+
+[Discuss a remote project on LinkedIn](https://www.linkedin.com/in/miladahmadi5800/)
 
 <a id="fa"></a>
 <div dir="rtl">
 
-## سلام، من میلاد احمدی هستم
+## توسعه فروشگاه‌های اینترنتی و ابزارهای هوش مصنوعی
 
-مدیریت فناوری اطلاعات سه دفتر رو بر عهده دارم و برای فروشگاه‌های اینترنتی نرم‌افزار می‌سازم. بخشی از کارم طراحی فروشگاه با Nuxt و توسعه افزونه‌های ووکامرس برای قیمت‌گذاری و همگام‌سازی موجودیه.
+با Nuxt فروشگاه اینترنتی طراحی می‌کنم و برای ووکامرس افزونه‌های اختصاصی می‌نویسم. محاسبه قیمت زیورآلات بر اساس وزن و نرخ لحظه‌ای طلا، همگام‌سازی موجودی چند فروشگاه و اتصال فروشگاه به بازارگاه‌های آنلاین از جمله کارهایی است که انجام داده‌ام.
 
-### دو ابزار برای کاربران و توسعه‌دهندگان وردپرس
+در کنار توسعه نرم‌افزار، مدیریت فناوری اطلاعات سه دفتر را بر عهده دارم. زیرساخت شبکه را مدیریت می‌کنم و ابزارهای داخلی موردنیاز همکارانم را توسعه می‌دهم.
 
-- **[دستیار](https://github.com/miladahmadi5800/dastyar)** از محتوای سایت به سؤال بازدیدکننده جواب می‌ده و در صورت نیاز گفتگو رو به پشتیبان می‌سپاره. استفاده از هوش مصنوعی اختیاریه.
-- **[Lean Guard](https://github.com/miladahmadi5800/lean-guard)** به Claude کمک می‌کنه کد وردپرس رو از نظر امنیت، بارگذاری فایل‌های اضافی و نمایش درست فارسی بررسی کنه.
+### پروژه‌های متن‌باز
 
-برای همکاری از راه دور، از طریق [لینکدین](https://www.linkedin.com/in/miladahmadi5800/) برام بنویسید از چه پلتفرمی استفاده می‌کنید، کجای کار زمان‌بره و چه نتیجه‌ای می‌خواید.
+- **[دستیار](https://github.com/miladahmadi5800/dastyar)** افزونه پشتیبانی وردپرس است. از محتوای سایت به پرسش‌های مشتری پاسخ می‌دهد و پشتیبان می‌تواند ادامه گفت‌وگو را به دست بگیرد. استفاده از هوش مصنوعی اختیاری است.
+- **[Lean Guard](https://github.com/miladahmadi5800/lean-guard)** ابزاری برای بازبینی کد وردپرس با Claude است. امنیت کد، نحوه بارگذاری فایل‌ها و نمایش صفحات راست‌به‌چپ را بررسی می‌کند و پیش از هر تغییر، گزارش می‌دهد.
 
-[وب‌سایت میلاد احمدی](https://miladahmadi.ir/)
+[گفت‌وگو درباره همکاری در لینکدین](https://www.linkedin.com/in/miladahmadi5800/) · [وب‌سایت میلاد احمدی](https://miladahmadi.ir/)
 
 </div>
