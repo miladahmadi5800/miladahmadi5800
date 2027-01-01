@@ -11,7 +11,7 @@ My focus is on developing software solutions, automating business processes, and
 ### Open-source projects
 
 - **[Dastyar](https://github.com/miladahmadi5800/dastyar#english)** brings customer support into WordPress. It answers questions from site content and lets a human take over the conversation. AI is optional.
-- **[Bazres](https://github.com/miladahmadi5800/lean-guard#english)** is a Claude skill for reviewing WordPress code. It checks security, asset loading and right-to-left layouts, then reports findings before making changes.
+- **[Bazres](https://github.com/miladahmadi5800/bazres#english)** is a Claude skill for reviewing WordPress code. It checks security, asset loading and right-to-left layouts, then reports findings before making changes.
 
 [Discuss a remote project on LinkedIn](https://www.linkedin.com/in/miladahmadi5800/)
 
@@ -27,7 +27,7 @@ My focus is on developing software solutions, automating business processes, and
 ### پروژه‌های متن‌باز
 
 - **[دستیار](https://github.com/miladahmadi5800/dastyar)** افزونه پشتیبانی وردپرس است. از محتوای سایت به پرسش‌های مشتری پاسخ می‌دهد و پشتیبان می‌تواند ادامه گفت‌وگو را به دست بگیرد. استفاده از هوش مصنوعی اختیاری است.
-- **[بازرس](https://github.com/miladahmadi5800/lean-guard)** ابزاری برای بازبینی کد وردپرس با Claude است. امنیت کد، نحوه بارگذاری فایل‌ها و نمایش صفحات راست‌به‌چپ را بررسی می‌کند و پیش از هر تغییر، گزارش می‌دهد.
+- **[بازرس](https://github.com/miladahmadi5800/bazres)** ابزاری برای بازبینی کد وردپرس با Claude است. امنیت کد، نحوه بارگذاری فایل‌ها و نمایش صفحات راست‌به‌چپ را بررسی می‌کند و پیش از هر تغییر، گزارش می‌دهد.
 
 [گفت‌وگو درباره همکاری در لینکدین](https://www.linkedin.com/in/miladahmadi5800/) · [وب‌سایت میلاد احمدی](https://miladahmadi.ir/)
 
