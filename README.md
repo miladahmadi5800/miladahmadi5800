@@ -2,11 +2,15 @@
 
 [Website](https://miladahmadi.ir/) · [LinkedIn](https://www.linkedin.com/in/miladahmadi5800/) · [فارسی](#fa)
 
-## E-commerce development & AI tools
+## About me
 
-I build Nuxt storefronts and custom WooCommerce plugins. My work includes pricing gold jewelry by weight and live gold rates, syncing stock across stores, and connecting online shops to marketplaces.
+My professional journey started with web development and SEO and evolved into IT management, software development, and artificial intelligence.
 
-Alongside development, I manage IT across three offices, from network infrastructure to the internal tools teams use every day.
+Over the years, alongside managing enterprise IT infrastructure, I've worked on custom websites, e-commerce platforms, WordPress plugins, and system integrations.
+
+Today, my focus is on building AI-powered solutions and simplifying complex business processes.
+
+I enjoy turning ideas into practical digital products and welcome opportunities to collaborate on new and challenging projects.
 
 ### Open-source projects
 
@@ -18,11 +22,15 @@ Alongside development, I manage IT across three offices, from network infrastruc
 <a id="fa"></a>
 <div dir="rtl">
 
-## توسعه فروشگاه‌های اینترنتی و ابزارهای هوش مصنوعی
+## درباره من
 
-با Nuxt فروشگاه اینترنتی طراحی می‌کنم و برای ووکامرس افزونه‌های اختصاصی می‌نویسم. محاسبه قیمت زیورآلات بر اساس وزن و نرخ لحظه‌ای طلا، همگام‌سازی موجودی چند فروشگاه و اتصال فروشگاه به بازارگاه‌های آنلاین از جمله کارهایی است که انجام داده‌ام.
+مسیر حرفه‌ای من از دنیای وب و سئو شروع شد و با مدیریت فناوری اطلاعات، توسعه نرم‌افزار و هوش مصنوعی ادامه پیدا کرد.
 
-در کنار توسعه نرم‌افزار، مدیریت فناوری اطلاعات سه دفتر را بر عهده دارم. زیرساخت شبکه را مدیریت می‌کنم و ابزارهای داخلی موردنیاز همکارانم را توسعه می‌دهم.
+در این سال‌ها، در کنار مدیریت زیرساخت‌های فناوری اطلاعات سازمانی، روی طراحی و توسعه وب‌سایت‌ها، فروشگاه‌های اینترنتی، افزونه‌های اختصاصی و یکپارچه‌سازی سیستم‌ها فعالیت داشته‌ام.
+
+این روزها بیشتر روی توسعه راهکارهای مبتنی بر هوش مصنوعی و ساده‌تر کردن فرایندهای پیچیده کسب‌وکار تمرکز دارم.
+
+از تبدیل ایده‌ها به محصولات کاربردی لذت می‌برم و همیشه آماده همکاری در پروژه‌های جدید و چالش‌برانگیز هستم.
 
 ### پروژه‌های متن‌باز
 
